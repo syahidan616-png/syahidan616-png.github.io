@@ -214,7 +214,7 @@ const LIVE_URL='https://www.facebook.com/share/1EF14oks8o/';   // Facebook Rasmi
 const RSVP_WA='60199841881';       // WhatsApp yang menerima RSVP (Cikgu Amru)
 const ATUR=[];                     // atur cara, contoh: [['10.30 pagi','Ketibaan tetamu'],['11.00 pagi','Pelancaran']]. Kosong = disembunyikan
 const KOD='55395a39486ead72600e4e1b98358d32deec07bd1bc26689952aca1a952a2a74';   // SHA-256 kod majlis (huruf besar, tanpa ruang)
-const TTD=[];                      // tandatangan e-Sijil, contoh: ['Nama penuh','Jawatan, ISG']. Kosong = disembunyikan
+const TTD=['Muhamad Amru Rusli','Pengarah, Pusat Pengajian ISG Malaysia'];   // nama dan jawatan pada e-Sijil. [] = disembunyikan
 /* =================== */
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],AS=window.AS||(n=>'as/'+n+'.webp'),BY=window.BY||(n=>'bunyi/'+n+'.mp3');
 const qs=new URLSearchParams(location.search),geser=qs.get('masa')?Date.parse(qs.get('masa'))-Date.now():0,kini=()=>Date.now()+geser;   // ?masa= untuk ujian sahaja
@@ -309,8 +309,8 @@ function sijil(){if(!sc)return;const nm=$('#sn').value.trim().replace(/\s+/g,' '
  sc.fillStyle='#FFC21A';sc.fillRect(X,930,L,12);
  t('telah hadir di',1036,50,600,'#4a5064');t('Majlis Pelancaran Rasmi',1130,82,900,'#15161B');t('Gayong Education',1220,82,900,'#15161B');
  t('Jumaat, 1 Januari 2027, 11.00 pagi',1322,46,700,'#15161B');t('Institut Silat Seni Gayong (ISG), Kok Lanas, Kelantan',1386,46,700,'#15161B');
- if(TTD.length){sc.fillStyle='#15161B';sc.fillRect(1800,1500,560,4);t(TTD[0],1550,40,800,'#15161B',560,1800);t(TTD[1],1596,34,600,'#4a5064',560,1800)}
- t('Anjuran Majlis Eksekutif Gayong (MEGA)',1550,38,800,'#15161B',TTD.length?860:L);t('Institut Silat Seni Gayong (ISG) Malaysia',1600,38,600,'#15161B',TTD.length?860:L);
+ if(TTD.length){t('Disahkan oleh',1500,34,600,'#4a5064',620,1740);t(TTD[0],1550,42,800,'#15161B',620,1740);t(TTD[1],1600,38,600,'#15161B',620,1740)}
+ t('Anjuran Majlis Eksekutif Gayong (MEGA)',1550,38,800,'#15161B',TTD.length?800:L);t('Institut Silat Seni Gayong (ISG) Malaysia',1600,38,600,'#15161B',TTD.length?800:L);
  t('Sijil ini mengesahkan kehadiran sahaja, bukan sijil kemahiran. Dijana melalui kad digital Gayong Education.',1672,30,600,'#4a5064');
  if(contoh){sc.save();sc.translate(1610,1040);sc.rotate(-.3);sc.globalAlpha=.13;sc.font='900 330px Archivo';sc.textAlign='center';sc.fillStyle='#D9231F';sc.fillText('CONTOH',0,110);sc.restore()}
  clearTimeout(sijil.t);sjB=null;$('#sjg').hidden=true;$('#sj').style.display='';if(!contoh&&nm)sijil.t=setTimeout(()=>$('#sj').toBlob(b=>{sjB=b;const g=$('#sjg');if(g.src)URL.revokeObjectURL(g.src);g.src=URL.createObjectURL(b);g.hidden=false;$('#sj').style.display='none'},'image/jpeg',.93),200)}

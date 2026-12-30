@@ -114,6 +114,9 @@ dl{margin-top:30px;border-top:4px solid var(--hitam)}dl div{display:grid;grid-te
 @media(max-height:720px){#buka h1{width:76%;margin:0 auto;font-size:34px}#ayat{margin-top:6px;font-size:16px;min-height:3em}#buka .plat img{width:136px}#buka .kand{padding-top:18px;padding-bottom:14px}#tali{margin-top:-14px}#lompat{margin-top:4px}}
 @media(max-width:350px){.kecil4{gap:7px}.kecil4 .pil span{padding:8px 4px 8px 34px;font-size:16px}.kecil4 .pil span::before{left:8px;width:19px;height:19px}#nav a{font-size:13px}}
 @media(max-height:600px){#tali{aspect-ratio:760/560;margin-top:-34px}}
+#lompat{position:relative}
+@media(min-width:621px){#tali canvas{-webkit-mask:linear-gradient(90deg,#0000,#000 14%,#000 86%,#0000);mask:linear-gradient(90deg,#0000,#000 14%,#000 86%,#0000)}}
+@media(min-aspect-ratio:1/1){#buka .kand{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;align-content:center;justify-items:center;max-width:min(1040px,150vh);gap:clamp(10px,4vh,34px) 30px}#tali{grid-column:2;grid-row:1/4;width:min(100%,calc((100vh - 40px)*1.05));aspect-ratio:760/720;max-width:none;align-self:center;margin:0}#buka h1{width:100%;font-size:46px}#ayat{min-height:2.8em}}
 @media(min-width:760px){section{padding-left:0}.isi{max-width:520px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}#buka .t{transition-duration:.01s}}
 </style></head>

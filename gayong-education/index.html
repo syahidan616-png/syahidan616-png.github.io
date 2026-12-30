@@ -301,7 +301,7 @@ function sijil(){if(!sc)return;const nm=$('#sn').value.trim().replace(/\s+/g,' '
  if(ikat.complete&&ikat.naturalWidth){sc.save();sc.beginPath();sc.rect(0,0,700,1754);sc.clip();sc.drawImage(ikat,-190,430,1080,900);sc.restore()}
  t('Dari gelanggang',1520,68,900,'#fff',560,70);t('ke era digital.',1598,68,900,'#FFC21A',560,70);
  /* logo */
- const g=lg.gedu_clean;if(g.complete&&g.naturalWidth)sc.drawImage(g,X-6,120,640,144);let x=2360;for(const k of ['lg_isg','lg_gtvet']){const q=lg[k];if(q.complete&&q.naturalWidth){const H=230,w=H*q.naturalWidth/q.naturalHeight;x-=w;sc.drawImage(q,x,80,w,H);x-=34}}
+ const g=lg.gedu_clean;if(g.complete&&g.naturalWidth)sc.drawImage(g,X-6,120,640,144);let x=2360;for(const k of ['lg_tvet','lg_isg','lg_gtvet']){const q=lg[k];if(q.complete&&q.naturalWidth){const H=230,w=H*q.naturalWidth/q.naturalHeight;x-=w;sc.drawImage(q,x,80,w,H);x-=34}}
  t('e-Sijil Penyertaan',530,190,900,'#15161B');t('Dengan ini disahkan bahawa',660,50,600,'#4a5064');
  /* nama: satu atau dua baris */
  const N=nm||'NAMA TETAMU';sc.font='900 112px Archivo';let br=[N];if(sc.measureText(N).width>L){const p=N.split(' ');let k=1,best=1e9;for(let i=1;i<p.length;i++){const d=Math.max(sc.measureText(p.slice(0,i).join(' ')).width,sc.measureText(p.slice(i).join(' ')).width);if(d<best){best=d;k=i}}if(p.length>1)br=[p.slice(0,k).join(' '),p.slice(k).join(' ')]}
